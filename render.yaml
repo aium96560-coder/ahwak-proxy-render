@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ahwak-proxy-render
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python app.py
